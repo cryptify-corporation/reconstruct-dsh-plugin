@@ -1,7 +1,7 @@
 # Reconstruct for DeepSeek Harness
 
-`@cryptify-corp/reconstruct-dsh` adds [Reconstruct](https://reconstruct.dev) to [DeepSeek Harness](https://www.npmjs.com/package/@deepseek-ai/dsh): the hosted Reconstruct MCP server and four agent
-skills that get a product from Reconstruct as ready code, put it into your project and compare your own pages with the reference.
+`@cryptify-corp/reconstruct-dsh` adds [Reconstruct](https://reconstruct.dev) to [DeepSeek Harness](https://www.npmjs.com/package/@deepseek-ai/dsh): the hosted Reconstruct MCP server and agent
+skills that find a product, get it as ready code, put it into your project and compare your own pages with the reference.
 
 Tested with DeepSeek Harness `0.2.2-rc.5`.
 
@@ -39,8 +39,11 @@ Reconstruct to this profile manually before, disable that connection so only one
 
 ## What you can do
 
+- Find interface examples and compare how several products solve the same task.
 - Find a published product and get its code: the whole product, one page, one section, its components or its design tokens.
 - Put the result into an existing project.
+- Turn a generated project into your own site: texts, links, pictures, brand colors and sections.
+- Restore original assets you have the rights to with Reconstruct CLI, on your computer.
 - Map design tokens, export web designs to Figma or Penpot, and get fonts and images that are available for download.
 - Compare your code with the reference and get a list of the differences.
 

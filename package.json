@@ -1,7 +1,7 @@
 {
   "name": "@cryptify-corp/reconstruct-dsh",
-  "version": "0.1.0",
-  "description": "Explore published products with Reconstruct MCP and four skills. Generate and integrate code, map design tokens, export web designs to Figma or Penpot, and compare your implementation with a reference.",
+  "version": "0.2.0",
+  "description": "Explore published products with Reconstruct MCP and agent skills. Generate and integrate code, restore your own assets, map design tokens, export web designs to Figma or Penpot, and compare your implementation with a reference.",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "./deepseek-harness/skills.js",
