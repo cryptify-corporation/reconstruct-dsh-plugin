@@ -1,0 +1,23 @@
+- insert:
+    - id: reconstruct-skill-location
+      name: '@cryptify-corp/reconstruct-dsh'
+
+    - id: reconstruct-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      inject: [reconstructSkills]
+      config:
+        providerName: reconstruct
+        includeDefaultRoots: false
+        bundledSkillDir: !!js ctx.reconstructSkills.directory
+        watch: false
+
+    - id: mcp-reconstruct
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [credentials]
+      config:
+        serverName: reconstruct
+        transport: streamable-http
+        url: https://reconstruct.dev/mcp
+        expandTemplates: true
+        headers:
+          Authorization: 'Bearer ${credential:CR_RECONSTRUCT_MCP_TOKEN}'

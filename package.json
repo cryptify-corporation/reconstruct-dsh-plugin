@@ -1,0 +1,38 @@
+{
+  "name": "@cryptify-corp/reconstruct-dsh",
+  "version": "0.1.0",
+  "description": "Explore published products with Reconstruct MCP and four skills. Generate and integrate code, map design tokens, export web designs to Figma or Penpot, and compare your implementation with a reference.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./deepseek-harness/skills.js",
+  "homepage": "https://reconstruct.dev/docs/agents/deepseek-harness",
+  "repository": "github:cryptify-corporation/reconstruct-dsh-plugin",
+  "bugs": "https://reconstruct.dev/support",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "agent-skills",
+    "reconstruct"
+  ],
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "files": [
+    "deepseek-harness",
+    "bundled-skills",
+    "LICENSE",
+    "!**/__pycache__/**",
+    "!**/*.py[co]"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./deepseek-harness/cordis.patch.yml"
+    }
+  }
+}
